@@ -1,0 +1,60 @@
+/* Container for the rating widget */
+.my_catalog_rating {
+    background-color: var(--mono-f8);
+    border: 1px var(--mono-d) solid;
+    border-radius: 3px;
+    width: 141px;
+    height: 32px;
+    padding: 6.5px;
+    padding-left: 10px;
+    margin: 0 auto; /* Centers it in the table cell */
+    opacity: 0.8;
+    cursor: pointer;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+/* The star sprite container */
+div.rating_stars {
+    background: url("https://e.snmc.io/2.5/img/star_sprite_4.png") no-repeat top left;
+    display: block;
+    width: 90px;
+    height: 16px;
+    margin-right: 5px;
+}
+
+/* The numeric display */
+div.rating_num {
+	display: block;
+	float: left;
+	width: 24px;
+	height: 16px;
+	line-height: 16px;
+	font-size: 1.1em;
+	color: var(--text-primary);
+}
+
+/* The loading text */
+div.rating_loading {
+    display: none;
+    width: 90px;
+    height: 16px;
+    margin-right: 5px;
+    line-height: 17px;
+    color: var(--mono-6);
+    font-size: 0.9em;
+}
+
+/* Sprite positioning for half-star increments */
+.star-0m { background-position: 0 0 !important; }
+.star-10m { background-position: 0 -66px !important; }
+.star-1m { background-position: 0 -132px !important; }
+.star-2m { background-position: 0 -198px !important; }
+.star-3m { background-position: 0 -264px !important; }
+.star-4m { background-position: 0 -330px !important; }
+.star-5m { background-position: 0 -396px !important; }
+.star-6m { background-position: 0 -462px !important; }
+.star-7m { background-position: 0 -528px !important; }
+.star-8m { background-position: 0 -594px !important; }
+.star-9m { background-position: 0 -660px !important; }

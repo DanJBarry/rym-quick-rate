@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- RYM Blue Background -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#207bbf" stroke="#185c8e" stroke-width="4"/>
+  
+  <!-- Golden Rating Star -->
+  <path d="M64 24 l12.3 25.1 27.7 4 -20 19.5 4.7 27.5 -24.7 -13 -24.7 13 4.7 -27.5 -20 -19.5 27.7 -4 z" 
+        fill="#ffca28" stroke="#d4a300" stroke-width="4" stroke-linejoin="round"/>
+</svg>
